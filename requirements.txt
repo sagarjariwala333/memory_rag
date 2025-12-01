@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+pydentic
+python-dotenv
+langchain[google-genai]
+openai
+chromadb
+langchain_community
+python-multipart
+langgraph>=0.0.20
